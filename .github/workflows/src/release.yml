@@ -7,7 +7,7 @@ on:
 
 jobs:
   release:
-    uses: sxzz/workflows/.github/workflows/release.yml@main
+    uses: sxzz/workflows/.github/workflows/release.yml@f28375b4094eed344670ee721e99acac3c5fe7b1 # main
     with:
       publish: true
     permissions:
